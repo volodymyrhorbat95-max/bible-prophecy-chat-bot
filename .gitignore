@@ -8,3 +8,6 @@
 /whaticket/frontend/build
 *.rar
 config
+service/
+@types/
+public/
