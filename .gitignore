@@ -1,0 +1,10 @@
+/nbproject/private/
+/nbproject/*
+/whaticket/backend/node_modules
+/whaticket/frontend/node_modules
+/whaticket/backend/*.env
+/whaticket/frontend/*.env
+/whaticket/backend/dist
+/whaticket/frontend/build
+*.rar
+config
